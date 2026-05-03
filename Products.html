@@ -1,0 +1,217 @@
+<html>
+<head>
+<title>
+coffee
+</title>
+</head>
+<style>
+body {
+    background-color:rgb(5, 221 ,174);
+}
+    .navbar {
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:orange;
+    padding: 2px;
+    }
+    .navbar a {
+    color: black;
+    text-decoration: none;
+    padding: 1px 2px;
+    }
+    .navbar a:hover {
+        background-color:orange;
+    }
+    .curations {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.curation-item {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.curation-item img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+}
+
+.curation-item p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1e3932;
+}
+.subscribe-button {
+  background-color: #d6f4f9; /* Light blue like in your image */
+  color: black;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.flex-container {
+display: flex;
+background-color:beige;
+padding: 2px;
+}
+.flex-item {
+margin: 1px;
+padding: 10px;
+text-align: center;
+flex: 1;
+}
+h2{
+  color:black;
+}
+.container {
+display: flex;
+justify-content: center;
+gap: 40px;
+margin-top: 20px;
+}
+
+.item {
+width: 200px;
+}
+
+.circle-image {
+width: 195px;
+height: 195px;
+border-radius: 50%;
+ overflow: hidden;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: #fff;
+ }
+
+.circle-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+ }
+
+.label {
+margin-top: 10px;
+font-weight: bold;
+font-size: 18px;
+}
+</style>
+<body>
+<div class="navbar">
+  <a href="Home1.html"><h2>Home</h2></a>
+  <a href="login.html"><h2>Login</h2></a>
+   <a href="Products.html"><h2>Products</h2></a>
+  <a href="Contact us.html"><h2>Contact us</h2></a>
+ 
+</div>
+<center>
+<h1>Handcrafted Curations</h1>
+</center>
+<div class="flex-container">
+   <div class="flex-item">
+  <a href="Bestseller1.html"><img src="bestseller.jpg"width="200"height="200"></a>
+  <h3>Bestseller</h3>
+   </div>
+   <div class="flex-item">
+  <a href="Drinks.html"><img src="drinks.jpg"width="200"height="200"></a>
+  <h3>Drinks</h3>
+   </div>
+   <div class="flex-item">
+  <a href="Food.html"><img src="food.jpg"width="200"height="200"></a>
+  <h3>Food</h3>
+   </div>
+   <div class="flex-item">
+  <a href="Ready to eat.html"><img src="choco.jpg"width="200"height="200"></a>
+  <h3>Ready to Eat</h3>
+   </div>
+</div>
+
+<center><h1>Coffee Products</h1></center>
+    <div class="container">
+      <div class="item">
+        <div class="circle-image">
+          <a href="espresso.html"><img src="espresso.jpg" alt="Bestseller"></a>
+        </div>
+        <div class="label">Espressso</div>
+        <h5>Price:($4.25)</h5>
+  <button onclick="location.href='add to cart.html'">Add to cart</button>
+      </div>
+      <div class="item">
+        <div class="circle-image">
+          <img src="Cappuccino.jpg" alt="Food">
+        </div>
+        <div class="label">Cappuccino</div>
+        <h5>Price:($4.25)</h5>
+<button onclick="location.href='add to cart.html'">Add to cart</button> 
+
+      </div>
+      <div class="item">
+        <div class="circle-image">
+          <img src="mocha.jpg" alt="Ready to Eat">
+        </div>
+        <div class="label">Mocha</div>
+        <h5>Price:($4.50)</h5>
+       <button onclick="location.href='add to cart.html'">Add to cart</button>
+      </div>
+      <div class="item">
+        <div class="circle-image">
+          <img src="latte.jpg" alt="Ready to Eat">
+          </div>
+          <div class="label">Latte</div>
+          <h5>Price:($5.25)</h5>
+      <button onclick="location.href='add to cart.html'">Add to cart</button>
+        </div>
+    </div>
+    <div class="container">
+    <div class="item">
+      <div class="circle-image">
+        <img src="jh1.jpg" alt="Ready to Eat">
+        </div>
+        <div class="label">Lungo</div>
+        <h5>Price:($3.25)</h5>
+      <button onclick="location.href='add to cart.html'">Add to cart</button>
+      </div>
+      <div class="item">
+        <div class="circle-image">
+          <img src="jh2.jpg" alt="Ready to Eat">
+          </div>
+          <div class="label">Galao</div>
+          <h5>Price:($6.25)</h5>
+       <button onclick="location.href='add to cart.html'">Add to cart</button>
+        </div>
+        <div class="item">
+          <div class="circle-image">
+            <img src="jh3.jpg" alt="Ready to Eat">
+            </div>
+            <div class="label">Macchiato</div>
+            <h5>Price:($4.05)</h5>
+        <button onclick="location.href='add to cart.html'">Add to cart</button>
+          </div>
+          <div class="item">
+            <div class="circle-image">
+              <img src="jh5.jpg" alt="Ready to Eat">
+              </div>
+              <div class="label">Affogato</div>
+              <h5>Price:($3.25)</h5>
+          <button onclick="location.href='add to cart.html'">Add to cart</button>
+            </div>
+          </div>
+      </div>
+          </div>
+       </body>
+             
+</html>
